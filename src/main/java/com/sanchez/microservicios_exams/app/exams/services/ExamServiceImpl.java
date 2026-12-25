@@ -1,12 +1,12 @@
 package com.sanchez.microservicios_exams.app.exams.services;
 
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamRequest;
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamResponse;
+import com.sanchez.microservicio_commons.app.commons.models.entity.Exam;
+import com.sanchez.microservicio_commons.app.commons.models.mappers.MapperExam;
 import com.sanchez.microservicios_exams.app.exams.exceptions.DuplicateResourceException;
 import com.sanchez.microservicios_exams.app.exams.exceptions.ExamNotFoundException;
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamRequest;
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamResponse;
-import com.sanchez.microservicios_exams.app.exams.models.entity.Exam;
-import com.sanchez.microservicios_exams.app.exams.models.entity.Question;
-import com.sanchez.microservicios_exams.app.exams.models.mappers.MapperExam;
+
 import com.sanchez.microservicios_exams.app.exams.repositories.ExamRepository;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

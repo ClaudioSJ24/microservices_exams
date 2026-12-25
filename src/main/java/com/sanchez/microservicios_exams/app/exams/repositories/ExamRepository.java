@@ -1,6 +1,7 @@
 package com.sanchez.microservicios_exams.app.exams.repositories;
 
-import com.sanchez.microservicios_exams.app.exams.models.entity.Exam;
+
+import com.sanchez.microservicio_commons.app.commons.models.entity.Exam;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

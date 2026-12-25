@@ -1,12 +1,12 @@
 package com.sanchez.microservicios_exams.app.exams.controllers;
 
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamRequest;
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamResponse;
+
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamRequest;
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamResponse;
 import com.sanchez.microservicios_exams.app.exams.services.ExamService;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.Size;
-import jakarta.ws.rs.Path;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.web.PageableDefault;

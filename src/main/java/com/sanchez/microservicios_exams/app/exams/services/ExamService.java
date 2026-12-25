@@ -1,7 +1,8 @@
 package com.sanchez.microservicios_exams.app.exams.services;
 
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamRequest;
-import com.sanchez.microservicios_exams.app.exams.models.dto.ExamResponse;
+
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamRequest;
+import com.sanchez.microservicio_commons.app.commons.models.dto.ExamResponse;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 
